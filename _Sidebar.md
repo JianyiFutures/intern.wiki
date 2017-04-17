@@ -4,9 +4,9 @@
 
 - [深挖和连接：卡片学习大法介绍](Cards)
 
-## HowTO
+## HowTo
 
-- [如何用 Issue 提个好问题](How2Ask)
+- [如何用 Issue 提个好问题？](How2Ask)
 
 - [如何查看已关闭的Issue？](How2RC)
 
