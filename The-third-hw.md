@@ -3,9 +3,15 @@
 2. 尝试根据美豆、豆粕、豆油价格，计算油厂的压榨利润
 3.根据11/12年度WASDE报告对产量预期的调整，回溯当时价格波动的原因
 
+***
+
 王沛文：[压榨利润与正反套](https://github.com/PwenWung/intern/blob/master/Trading/%E5%8E%8B%E6%A6%A8%E5%88%A9%E6%B6%A6%E4%B8%8E%E6%AD%A3%E5%8F%8D%E5%A5%97.md)
+
 [第三次培训课堂笔记](https://github.com/PwenWung/intern/blob/master/PAPER/%E7%AC%AC%E4%B8%89%E6%AC%A1%E5%9F%B9%E8%AE%AD%E7%AC%94%E8%AE%B0.md)
+
 [2011~2012单产，面积产量与价格的分析](https://github.com/PwenWung/intern/blob/master/USDA_Reports/3w3(170412)11-12年美国单产、面积与价格的分析.md)
+
+***
 
 弓敏:
 
@@ -15,11 +21,15 @@
 
 [3W1(170410)第三次课程笔记](https://github.com/GM163/intern/blob/master/3W1(170410)%E7%AC%AC%E4%B8%89%E6%AC%A1%E8%AF%BE%E7%A8%8B%E7%AC%94%E8%AE%B0.md)
 
+***
+
 叶熙芬:[3wd1（170410）培训重点梳理](https://github.com/XifenYE/intern/blob/master/Foundation/note/3wd1%EF%BC%88170410%EF%BC%89%E5%9F%B9%E8%AE%AD%E9%87%8D%E7%82%B9%E6%A2%B3%E7%90%86.md)
 
 [3wd2（170411）2012年06-11WASDE报告对产量预期调整分析](https://github.com/XifenYE/intern/blob/master/USDA_Reports/Notes/3wd2%EF%BC%88170411%EF%BC%892012%E5%B9%B406-11WASDE%E6%8A%A5%E5%91%8A%E5%AF%B9%E4%BA%A7%E9%87%8F%E9%A2%84%E6%9C%9F%E8%B0%83%E6%95%B4%E5%88%86%E6%9E%90.md)
 
 [3wd4（170413）大豆压榨套利分析](https://github.com/XifenYE/intern/blob/master/USDA_Reports/Notes/3wd4%EF%BC%88170413%EF%BC%89%E5%A4%A7%E8%B1%86%E5%8E%8B%E6%A6%A8%E5%A5%97%E5%88%A9%E5%88%86%E6%9E%90.md)
+
+***
 
 秦正宇:
 [3wd3(170412)第三次课堂总结](https://github.com/qinzhengyu/intern/blob/master/class%20notes/class-3.md)  
