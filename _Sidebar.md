@@ -1,6 +1,6 @@
 ## 置顶
 
-- [新手包](NewPackage)
+- [新手包](InfoNewPackage)
 
 - [深挖和连接：卡片学习大法介绍](Cards)
 
