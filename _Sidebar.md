@@ -6,7 +6,9 @@
 
 ## HowTo
 
-- [如何用 Issue 提个好问题？](How2Ask)
+- [如何用 Issue 提个好问题？(ZH)](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/master/README-zh_CN.md)
+
+- [如何用 Issue 提个好问题？(EN)](How2Ask)
 
 - [如何查看已关闭的Issue？](How2RC)
 
