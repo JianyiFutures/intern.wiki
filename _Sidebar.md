@@ -4,6 +4,10 @@
 
 - [深挖和连接：卡片学习大法介绍](Cards)
 
+## 资源
+
+- [美国农业部报告链接整理](USDA_R1)
+
 ## HowTo
 
 - [如何用 Issue 提个好问题？(ZH)](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/master/README-zh_CN.md)
