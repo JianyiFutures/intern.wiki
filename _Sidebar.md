@@ -14,6 +14,8 @@
 
 ## HowTo
 
+- [中文排版指南](How2Write)
+
 - [如何用 Issue 提个好问题？(ZH)](https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way/blob/master/README-zh_CN.md)
 
 - [如何用 Issue 提个好问题？(EN)](How2Ask)
