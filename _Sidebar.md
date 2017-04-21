@@ -18,9 +18,7 @@
 
 - [中文排版指南](How2Write)
 
-- [如何用 Issue 提个好问题？(ZH)](How2Ask_ZH)
-
-- [如何用 Issue 提个好问题？(EN)](How2Ask)
+- [如何用 Issue 提个好问题？](How2Ask_ZH)
 
 - [如何查看已关闭的Issue？](How2RC)
 
