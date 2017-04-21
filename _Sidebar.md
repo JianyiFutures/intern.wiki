@@ -6,9 +6,9 @@
 
 ## 协作规范
 
-- [Wiki禁止事项清单](HbNotDoIt)
-
 - [缩写规约](HbShortRule)
+
+- [Wiki 禁止事项清单](HbNotDoIt)
 
 ## 资源
 
