@@ -4,15 +4,15 @@
 
 http://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1194
 
-- Crop Progress(4~11月每周更新)
+- Crop Progress (4~11月每周更新)
 
 http://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1048
 
-- Grain Stocks(每年1/3/6/9月更新)
+- Grain Stocks (每年1/3/6/9月更新)
 
 http://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1079
 
-- Prospective Plantings(每年3月底更新)
+- Prospective Plantings (每年3月底更新)
 
 http://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1136
 
@@ -27,6 +27,3 @@ https://www.nass.usda.gov/Publications/Reports_By_Date/index.php
 https://www.ers.usda.gov/calendar/
 
 ![2017-04-11_171852](https://cloud.githubusercontent.com/assets/23654385/24901877/fd06b906-1eda-11e7-861d-42986a968d4d.png)
-
-### 检索数据：
-https://apps.fas.usda.gov/psdonline/app/index.html#/app/advQuery
