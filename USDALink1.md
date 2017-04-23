@@ -16,6 +16,9 @@ http://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1079
 
 http://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1136
 
+- Foreign Agricultural Service -> Custom Query, 可以查询中国等外国数据
+
+https://apps.fas.usda.gov/psdonline/app/index.html#/app/advQuery
 
 ### 按日历查看报告：
 
