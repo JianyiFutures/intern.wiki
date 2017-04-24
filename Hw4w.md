@@ -18,11 +18,11 @@
   - [对应月份应看的问题](#GM1635)
   - [豆粕需求问题](#GM1636)
 - [王沛文](#pwenwung)
-  - [回顾期货相关知识](#pwenwung1)
-  - [美豆的特点](#pwenwung2)
-  - [贸易流程](#pwenwung3)
-  - [压榨产物](#pwenwung4)
-  - [培训心得](#pwenwung5)
+  - [回顾期货相关知识](#PwenWung1)
+  - [美豆的特点](#PwenWung2)
+  - [贸易流程](#PwenWung3)
+  - [压榨产物](#PwenWung4)
+  - [培训心得](#PwenWung5)
 
 <a name='xifenye' />
 
