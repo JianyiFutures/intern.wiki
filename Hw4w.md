@@ -138,13 +138,16 @@
 - 油类成为一个价格体系相互关联，菜籽油种植于湖南湖北等长江地区，量少不足在市场大量流通，且国家收储，棕榈油产于印尼、马来西亚，多用于工业用油
 - 豆一豆二是国内大豆，多用于食用，作为独立体系
 - 进口大豆与国内豆粕组成一个价格体系，由于国家出于粮食安全考量，对玉米进行收储政策，而我国对大豆需求旺盛，导致大豆依靠进口
+
+<a name='GM1632' />
+
 ## CBOT价格
 - 直接影响CBOT价格的即供求关系，由于世界需求量，尤其中国的需求是平稳上升的，所以供求是主要的影响因素，影响的方向总的来说是产量，气候、政策等可以影响产量，而这些都可以体现在数据上USDA
 - [年度面积展望报告](http://http://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1136)每年3月31日出
 - [供需平衡表](http://http://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1194)每月10日左右出（每月预测的单产、面积）
 - [种植进度](http://http://usda.mannlib.cornell.edu/MannUsda/viewDocumentInfo.do?documentID=1048)每年4-11月出，每周出一次
 
-<a name='GM1632' />
+<a name='GM1633' />
 
 ## CNF价格
 - CNF=FOB+海运费+海运保险
@@ -157,8 +160,6 @@
 - 运输期 美湾大豆经巴拿马运河一般为30天，经好望角为45天；美西大豆为20-25天；南美大豆为40-45天
 
 - 到岸后：速谴费or滞期费
-
-<a name='GM1633' />
 
 ## 大豆贸易流程
 ![](http://i.imgur.com/XqV4gKn.jpg)
