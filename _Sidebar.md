@@ -27,3 +27,14 @@
 - [如何查看已关闭的Issue？](How2RC)
 
 - [如何到其他同学的仓库串门？](How2CM)
+
+## 基本知识
+- [系统知识梳理](https://github.com/JianyiFutures/intern/wiki/4W-Hw)
+
+## 供给因素
+
+## 需求因素
+- [生猪以及禽类对豆粕价格的影响](https://github.com/JianyiFutures/intern/wiki/4W-Task)
+
+## 其它因素
+- [汇率和贴水如何影响压榨套利](https://github.com/JianyiFutures/intern/wiki/3W-Ask)
