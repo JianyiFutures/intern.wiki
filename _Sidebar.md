@@ -10,6 +10,8 @@
 
 - [Wiki 禁止事项清单](HbNotDoIt)
 
+- [私库和WiKi文件的处理规约](https://github.com/JianyiFutures/intern/wiki/5W-Task1)
+
 ## 资源
 
 - [美国农业部报告链接整理](USDALink1)
