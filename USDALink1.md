@@ -41,7 +41,7 @@ https://apps.fas.usda.gov/psdonline/app/index.html#/app/advQuery
 https://apps.fas.usda.gov/esrquery/esrq.aspx
 
 - 农作物播种进度&生长情况数据检索：
-https://apps.fas.usda.gov/export-sales/esrd1.html
+https://www.nass.usda.gov/Quick_Stats/Lite/#135237F8-0E54-3D98-A32A-1E910EB4534E
 
 ### 说明
 1. 每周出口销售报告的数据常常不够准确，因为很常在下一周会对上一周数据进行更正，也就是说上一周报告中的数据是错的，比如3.30号报告中国销售量是37.01，但是4.6号报告就有对中国数据的Adjustments，3.30号数据应该是37.01-6.44=30.57，同时总的出口销量也有变化
