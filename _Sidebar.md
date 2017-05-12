@@ -33,6 +33,9 @@
 ## 基本知识
 - [系统知识梳理](https://github.com/JianyiFutures/intern/wiki/4W-Hw)
 
+## USDA报告-简报
+- [周销售报告](https://github.com/JianyiFutures/intern/wiki/Report%E2%80%94sales)
+
 ## 供给因素
 
 ## 需求因素
