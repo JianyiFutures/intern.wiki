@@ -36,6 +36,9 @@
 ## USDA报告-简报
 - [周销售报告](https://github.com/JianyiFutures/intern/wiki/Report%E2%80%94sales)
 
+## 马云演讲汇总
+- [2017年演讲](https://github.com/JianyiFutures/intern/wiki/JackMa-speech)
+
 ## 供给因素
 
 ## 需求因素
