@@ -36,8 +36,6 @@
 ## USDA报告-简报
 - [周销售报告](https://github.com/JianyiFutures/intern/wiki/Report%E2%80%94sales)
 
-## 马云演讲汇总
-- [2017年演讲](https://github.com/JianyiFutures/intern/wiki/JackMa-speech)
 
 ## 供给因素
 
@@ -46,3 +44,7 @@
 
 ## 其它因素
 - [汇率和贴水如何影响压榨套利](https://github.com/JianyiFutures/intern/wiki/3W-Ask)
+
+## 马云演讲汇总
+- [2017年演讲](https://github.com/JianyiFutures/intern/wiki/JackMa-speech)
+
