@@ -16,6 +16,12 @@
 
 - [美国农业部报告链接整理](USDALink1)
 
+## USDA报告-简报
+- [周销售报告](https://github.com/JianyiFutures/intern/wiki/Report%E2%80%94sales)
+
+## 基本面信息
+- [五月](https://github.com/JianyiFutures/intern/wiki/Soybean-Information_1705)
+
 ## 作业汇总
 
 - [第五周](Hw4w)
@@ -33,8 +39,6 @@
 ## 基本知识
 - [系统知识梳理](https://github.com/JianyiFutures/intern/wiki/4W-Hw)
 
-## USDA报告-简报
-- [周销售报告](https://github.com/JianyiFutures/intern/wiki/Report%E2%80%94sales)
 
 
 ## 供给因素
