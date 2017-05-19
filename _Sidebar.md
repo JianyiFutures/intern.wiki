@@ -45,10 +45,5 @@
 ## 其它因素
 - [汇率和贴水如何影响压榨套利](https://github.com/JianyiFutures/intern/wiki/3W-Ask)
 
-## 大事预览
-- [国内大事记](https://github.com/JianyiFutures/intern/wiki/Domestic-News)
-- [国外大事记](https://github.com/JianyiFutures/intern/wiki/Internationl-News)
 
-## 马云演讲汇总
-- [2017年演讲](https://github.com/JianyiFutures/intern/wiki/JackMa-speech)
 
